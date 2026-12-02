@@ -1,0 +1,196 @@
+== schematic netlist (kicad-cli export) ==
+  PASS  A    GPIO17 (DevKit pad 10) -> U2.A8 (pin 9) only
+  PASS  A    U2.B8 (pin 11) -> J1 pin 3 only (net /A_5V)
+  PASS  B    GPIO18 (DevKit pad 11) -> U2.A7 (pin 8) only
+  PASS  B    U2.B7 (pin 12) -> J1 pin 4 only (net /B_5V)
+  PASS  C    GPIO5  (DevKit pad 5) -> U2.A3 (pin 4) only
+  PASS  C    U2.B3 (pin 16) -> J1 pin 9 only (net /C_5V)
+  PASS  D    GPIO6  (DevKit pad 6) -> U2.A2 (pin 3) only
+  PASS  D    U2.B2 (pin 17) -> J1 pin 10 only (net /D_5V)
+  PASS  E    GPIO10 (DevKit pad 18) -> U2.A1 (pin 2) only
+  PASS  E    U2.B1 (pin 18) -> J1 pin 11 only (net /E_5V)
+  PASS  GCLK GPIO15 (DevKit pad 8) -> U2.A6 (pin 7) only
+  PASS  GCLK U2.B6 (pin 13) -> series R [('R2', '2')]
+  PASS  GCLK R2 -> J1 pin 5 only (net /GCLK_5V)
+  PASS  LAT  GPIO16 (DevKit pad 9) -> U2.A5 (pin 6) only
+  PASS  LAT  U2.B5 (pin 14) -> series R [('R3', '2')]
+  PASS  LAT  R3 -> J1 pin 6 only (net /LAT_5V)
+  PASS  DCLK GPIO7  (DevKit pad 7) -> U2.A4 (pin 5) only
+  PASS  DCLK U2.B4 (pin 15) -> series R [('R4', '2')]
+  PASS  DCLK R4 -> J1 pin 7 only (net /DCLK_5V)
+  PASS  R1   GPIO4  (DevKit pad 4) -> U3.A8 (pin 9) only
+  PASS  R1   U3.B8 (pin 11) -> J1 pin 12 only (net /R1_5V)
+  PASS  G1   GPIO21 (DevKit pad 23) -> U3.A7 (pin 8) only
+  PASS  G1   U3.B7 (pin 12) -> J1 pin 13 only (net /G1_5V)
+  PASS  B1   GPIO14 (DevKit pad 22) -> U3.A6 (pin 7) only
+  PASS  B1   U3.B6 (pin 13) -> J1 pin 14 only (net /B1_5V)
+  PASS  R2   GPIO47 (DevKit pad 24) -> U3.A5 (pin 6) only
+  PASS  R2   U3.B5 (pin 14) -> J1 pin 16 only (net /R2_5V)
+  PASS  G2   GPIO42 (DevKit pad 35) -> U3.A4 (pin 5) only
+  PASS  G2   U3.B4 (pin 15) -> J1 pin 17 only (net /G2_5V)
+  PASS  B2   GPIO41 (DevKit pad 34) -> U3.A3 (pin 4) only
+  PASS  B2   U3.B3 (pin 16) -> J1 pin 18 only (net /B2_5V)
+  PASS  R3   GPIO40 (DevKit pad 33) -> U3.A2 (pin 3) only
+  PASS  R3   U3.B2 (pin 17) -> J1 pin 19 only (net /R3_5V)
+  PASS  G3   GPIO39 (DevKit pad 32) -> U3.A1 (pin 2) only
+  PASS  G3   U3.B1 (pin 18) -> J1 pin 20 only (net /G3_5V)
+  PASS  B3   GPIO38 (DevKit pad 31) -> U4.A4 (pin 5) only
+  PASS  B3   U4.B4 (pin 15) -> J1 pin 21 only (net /B3_5V)
+  PASS  R4   GPIO37 (DevKit pad 30) -> U4.A3 (pin 4) only
+  PASS  R4   U4.B3 (pin 16) -> J1 pin 23 only (net /R4_5V)
+  PASS  G4   GPIO36 (DevKit pad 29) -> U4.A2 (pin 3) only
+  PASS  G4   U4.B2 (pin 17) -> J1 pin 24 only (net /G4_5V)
+  PASS  B4   GPIO35 (DevKit pad 28) -> U4.A1 (pin 2) only
+  PASS  B4   U4.B1 (pin 18) -> J1 pin 25 only (net /B4_5V)
+  PASS  J1 pin 15 is GND
+  PASS  J1 pin 22 is GND
+  PASS  J1 pin 1 unconnected
+  PASS  J1 pin 2 unconnected
+  PASS  J1 pin 8 unconnected
+  PASS  J1 pin 26 unconnected
+  PASS  J1 pin 27 unconnected
+  PASS  J1 pin 28 unconnected
+  PASS  J1 pin 29 unconnected
+  PASS  J1 pin 30 unconnected
+  PASS  GPIO1 has no connection
+  PASS  GPIO2 has no connection
+  PASS  GPIO48 has no connection
+  PASS  GPIO3 has no connection
+  PASS  GPIO45 has no connection
+  PASS  GPIO46 has no connection
+  PASS  GPIO43 has no connection
+  PASS  GPIO44 has no connection
+  PASS  note: GPIO38 is B3 here (and the v1.1 DevKit RGB LED)
+  PASS  /OE of U2-U4 + 10k pull-up on GPIO9 (/BUF_OE)
+  PASS  pull-up R1 to +5V
+  PASS  U2 DIR=VCC=+5V, GND
+  PASS  U3 DIR=VCC=+5V, GND
+  PASS  U4 DIR=VCC=+5V, GND
+  PASS  U4 unused A input pin 6 tied to GND
+  PASS  U4 unused A input pin 7 tied to GND
+  PASS  U4 unused A input pin 8 tied to GND
+  PASS  U4 unused A input pin 9 tied to GND
+  PASS  U4 unused B output pin 11 open
+  PASS  U4 unused B output pin 12 open
+  PASS  U4 unused B output pin 13 open
+  PASS  U4 unused B output pin 14 open
+  PASS  USB-C D-/D+ (both orientations) -> GPIO19/GPIO20 native USB
+  PASS  AMS1117-3.3: logic 5 V -> module 3V3
+  PASS  module GND pins + EPAD
+  PASS  EN: 10k pull-up, 1uF to GND (power-on reset)
+  PASS  GPIO0: BOOT button to GND (internal pull-up)
+  PASS  245 VCC on the logic 5 V made by U7 (AP63205)
+  PASS  USB-C VBUS -> U5 VIN and U7 VIN (/VBUS)
+  PASS  USB-C CC1/CC2 -> CH221K
+  PASS  CH221K Rset 200k on CFG = 20 V
+  PASS  5.1k Rd on CC1/CC2 (WCH reference)
+  PASS  SMAJ24A TVS on VBUS
+  PASS  U5 SW -> L1 -> J2 pin 2 (tile +5 V, right screw); J2 pin 1 GND (/+5V_TILE)
+  PASS  GPIO8 = VBUS x 10k/(100k+10k)
+  PASS  GPIO12 = TILE_PG (3.3 V pull-up)
+  PASS  TPS56A37 FB divider 75k/10k -> Vout 5.10 V
+  PASS  TPS56A37 EN UVLO 220k/20k: on at 13.9 V, off below 12.0 V (15/20 V run, <=12 V off)
+  PASS  MODE 52.3k to GND
+  PASS  BOOT cap between BOOT and SW
+  PASS  PGND/AGND to GND
+  PASS  GPIO13 unused
+  PASS  status LED: GPIO11 -> 1k -> D4 anode, cathode GND
+  -> 0 failure(s)
+== routed PCB pad nets ==
+  PASS  A    GPIO17 (DevKit pad 10) -> U2.A8 (pin 9) only
+  PASS  A    U2.B8 (pin 11) -> J1 pin 3 only (net /A_5V)
+  PASS  B    GPIO18 (DevKit pad 11) -> U2.A7 (pin 8) only
+  PASS  B    U2.B7 (pin 12) -> J1 pin 4 only (net /B_5V)
+  PASS  C    GPIO5  (DevKit pad 5) -> U2.A3 (pin 4) only
+  PASS  C    U2.B3 (pin 16) -> J1 pin 9 only (net /C_5V)
+  PASS  D    GPIO6  (DevKit pad 6) -> U2.A2 (pin 3) only
+  PASS  D    U2.B2 (pin 17) -> J1 pin 10 only (net /D_5V)
+  PASS  E    GPIO10 (DevKit pad 18) -> U2.A1 (pin 2) only
+  PASS  E    U2.B1 (pin 18) -> J1 pin 11 only (net /E_5V)
+  PASS  GCLK GPIO15 (DevKit pad 8) -> U2.A6 (pin 7) only
+  PASS  GCLK U2.B6 (pin 13) -> series R [('R2', '2')]
+  PASS  GCLK R2 -> J1 pin 5 only (net /GCLK_5V)
+  PASS  LAT  GPIO16 (DevKit pad 9) -> U2.A5 (pin 6) only
+  PASS  LAT  U2.B5 (pin 14) -> series R [('R3', '2')]
+  PASS  LAT  R3 -> J1 pin 6 only (net /LAT_5V)
+  PASS  DCLK GPIO7  (DevKit pad 7) -> U2.A4 (pin 5) only
+  PASS  DCLK U2.B4 (pin 15) -> series R [('R4', '2')]
+  PASS  DCLK R4 -> J1 pin 7 only (net /DCLK_5V)
+  PASS  R1   GPIO4  (DevKit pad 4) -> U3.A8 (pin 9) only
+  PASS  R1   U3.B8 (pin 11) -> J1 pin 12 only (net /R1_5V)
+  PASS  G1   GPIO21 (DevKit pad 23) -> U3.A7 (pin 8) only
+  PASS  G1   U3.B7 (pin 12) -> J1 pin 13 only (net /G1_5V)
+  PASS  B1   GPIO14 (DevKit pad 22) -> U3.A6 (pin 7) only
+  PASS  B1   U3.B6 (pin 13) -> J1 pin 14 only (net /B1_5V)
+  PASS  R2   GPIO47 (DevKit pad 24) -> U3.A5 (pin 6) only
+  PASS  R2   U3.B5 (pin 14) -> J1 pin 16 only (net /R2_5V)
+  PASS  G2   GPIO42 (DevKit pad 35) -> U3.A4 (pin 5) only
+  PASS  G2   U3.B4 (pin 15) -> J1 pin 17 only (net /G2_5V)
+  PASS  B2   GPIO41 (DevKit pad 34) -> U3.A3 (pin 4) only
+  PASS  B2   U3.B3 (pin 16) -> J1 pin 18 only (net /B2_5V)
+  PASS  R3   GPIO40 (DevKit pad 33) -> U3.A2 (pin 3) only
+  PASS  R3   U3.B2 (pin 17) -> J1 pin 19 only (net /R3_5V)
+  PASS  G3   GPIO39 (DevKit pad 32) -> U3.A1 (pin 2) only
+  PASS  G3   U3.B1 (pin 18) -> J1 pin 20 only (net /G3_5V)
+  PASS  B3   GPIO38 (DevKit pad 31) -> U4.A4 (pin 5) only
+  PASS  B3   U4.B4 (pin 15) -> J1 pin 21 only (net /B3_5V)
+  PASS  R4   GPIO37 (DevKit pad 30) -> U4.A3 (pin 4) only
+  PASS  R4   U4.B3 (pin 16) -> J1 pin 23 only (net /R4_5V)
+  PASS  G4   GPIO36 (DevKit pad 29) -> U4.A2 (pin 3) only
+  PASS  G4   U4.B2 (pin 17) -> J1 pin 24 only (net /G4_5V)
+  PASS  B4   GPIO35 (DevKit pad 28) -> U4.A1 (pin 2) only
+  PASS  B4   U4.B1 (pin 18) -> J1 pin 25 only (net /B4_5V)
+  PASS  J1 pin 15 is GND
+  PASS  J1 pin 22 is GND
+  PASS  J1 pin 1 unconnected
+  PASS  J1 pin 2 unconnected
+  PASS  J1 pin 8 unconnected
+  PASS  J1 pin 26 unconnected
+  PASS  J1 pin 27 unconnected
+  PASS  J1 pin 28 unconnected
+  PASS  J1 pin 29 unconnected
+  PASS  J1 pin 30 unconnected
+  PASS  GPIO1 has no connection
+  PASS  GPIO2 has no connection
+  PASS  GPIO48 has no connection
+  PASS  GPIO3 has no connection
+  PASS  GPIO45 has no connection
+  PASS  GPIO46 has no connection
+  PASS  GPIO43 has no connection
+  PASS  GPIO44 has no connection
+  PASS  note: GPIO38 is B3 here (and the v1.1 DevKit RGB LED)
+  PASS  /OE of U2-U4 + 10k pull-up on GPIO9 (/BUF_OE)
+  PASS  pull-up R1 to +5V
+  PASS  U2 DIR=VCC=+5V, GND
+  PASS  U3 DIR=VCC=+5V, GND
+  PASS  U4 DIR=VCC=+5V, GND
+  PASS  U4 unused A input pin 6 tied to GND
+  PASS  U4 unused A input pin 7 tied to GND
+  PASS  U4 unused A input pin 8 tied to GND
+  PASS  U4 unused A input pin 9 tied to GND
+  PASS  U4 unused B output pin 11 open
+  PASS  U4 unused B output pin 12 open
+  PASS  U4 unused B output pin 13 open
+  PASS  U4 unused B output pin 14 open
+  PASS  USB-C D-/D+ (both orientations) -> GPIO19/GPIO20 native USB
+  PASS  AMS1117-3.3: logic 5 V -> module 3V3
+  PASS  module GND pins + EPAD
+  PASS  EN: 10k pull-up, 1uF to GND (power-on reset)
+  PASS  GPIO0: BOOT button to GND (internal pull-up)
+  PASS  245 VCC on the logic 5 V made by U7 (AP63205)
+  PASS  USB-C VBUS -> U5 VIN and U7 VIN (/VBUS)
+  PASS  USB-C CC1/CC2 -> CH221K
+  PASS  CH221K Rset 200k on CFG = 20 V
+  PASS  5.1k Rd on CC1/CC2 (WCH reference)
+  PASS  SMAJ24A TVS on VBUS
+  PASS  U5 SW -> L1 -> J2 pin 2 (tile +5 V, right screw); J2 pin 1 GND (/+5V_TILE)
+  PASS  GPIO8 = VBUS x 10k/(100k+10k)
+  PASS  GPIO12 = TILE_PG (3.3 V pull-up)
+  PASS  TPS56A37 FB divider 75k/10k -> Vout 5.10 V
+  PASS  TPS56A37 EN UVLO 220k/20k: on at 13.9 V, off below 12.0 V (15/20 V run, <=12 V off)
+  PASS  MODE 52.3k to GND
+  PASS  BOOT cap between BOOT and SW
+  PASS  PGND/AGND to GND
+  PASS  GPIO13 unused
+  PASS  status LED: GPIO11 -> 1k -> D4 anode, cathode GND
+  -> 0 failure(s)

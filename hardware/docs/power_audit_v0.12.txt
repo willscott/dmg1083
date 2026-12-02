@@ -1,0 +1,13 @@
+  VBUS F band, USB vias -> bar (narrowest at x=14.5)  5.00 mm | 3.25 A:   1.4 C (1oz)   0.5 C (2oz)
+  VBUS F bar down to U5 VIN (narrowest at y=20.25)  2.85 mm | 3.25 A:   3.6 C (1oz)   1.1 C (2oz)
+  tile 5V below L1 pad (narrowest at y=44.7)      9.80 mm | 8 A:   3.6 C (1oz)   1.2 C (2oz) | 10 A:   6.0 C (1oz)   1.9 C (2oz)
+  tile 5V pour, caps -> J2 + (narrowest at y=46.5)  6.00 mm | 8 A:   8.1 C (1oz)   2.6 C (2oz) | 10 A:  13.5 C (1oz)   4.3 C (2oz)
+  GND return J2 -> U5, F+B, x 10-45 (narrowest at y=34.75) 38.46 mm | 8 A:   0.4 C (1oz)   0.1 C (2oz) | 10 A:   0.6 C (1oz)   0.2 C (2oz)
+  GND return B corridor only (x 22.6-30) (narrowest at y=29.75)  8.05 mm | 8 A:   5.0 C (1oz)   1.6 C (2oz) | 10 A:   8.3 C (1oz)   2.6 C (2oz)
+  pour /VBUS      F.Cu: other-net copper kept >= 0.30 mm away
+  pour /VBUS      B.Cu: other-net copper kept >= 0.30 mm away
+  pour /+5V_TILE  F.Cu: other-net copper kept >= 0.30 mm away
+  pour /SW        F.Cu: other-net copper kept >= 0.30 mm away
+  vias /VBUS      14  (sizes [(0.6, 0.3)])
+  vias /+5V_TILE  2  (sizes [(0.6, 0.3)])
+  vias GND        60  (sizes [(0.6, 0.3)])

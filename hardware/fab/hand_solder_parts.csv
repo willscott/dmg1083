@@ -1,0 +1,4 @@
+Ref,Part,Qty,Notes
+J1,"2x15 shrouded box header, 2.54 mm, straight",1,"Key slot towards the board edge. Ribbon: straight-through IDC, pin 1 to pin 1."
+J2,"2-pin screw terminal 5.08 mm rated >=15 A (Phoenix MKDS 3/2-5,08, 24 A, or clone)",1,"TILE 5V OUT on the bottom edge next to J1, wire entry facing the edge. Right screw (by J1) = +5 V, left = GND. Use >=1.5 mm2 (16 AWG) leads for 8-10 A."
+H1-H4,M3 screws / standoffs,4,"3.2 mm holes, 3.2 mm copper keep-out"

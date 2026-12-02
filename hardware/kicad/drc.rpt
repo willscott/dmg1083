@@ -1,0 +1,21 @@
+** Drc report for dmg1083_driver.kicad_pcb **
+** Created on 2026-11-09T06:47:35 **
+** Report includes: Errors, Warnings, Exclusions **
+
+** Found 0 DRC violations **
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - PTH inside courtyard
+    - NPTH inside courtyard
+    - Footprint not found in libraries
+    - Footprint doesn't match copy in library
+
+** End of Report **
